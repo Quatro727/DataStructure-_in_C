@@ -15,3 +15,4 @@ Each code of directory is compiled and tested in Fedora Linux environment
 └── Chapter 03: Queue 
 └── Chapter 04: LinkedList 
 └── Chapter 05: Tree 
+└── Chapter 06: Priority Queue 
