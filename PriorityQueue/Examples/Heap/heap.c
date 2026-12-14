@@ -31,7 +31,8 @@ element delete_max_heap(HeapType *h)
     temp = h->heap[(h->heap_size)--];
     parent = 1;
     child = 2;
-
+    
+    //find a node larger tha n current node
     while (child <= h->heap_size) {
         if ((child < h->heap_size) && (h->heap[child].key < h->heap[child + 1].key)) 
             child++;

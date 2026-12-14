@@ -6,6 +6,7 @@
 
 #define MAX_ELEMENT 200
 
+//define element of heap as structure
 typedef struct {
     int key;
 } element;
