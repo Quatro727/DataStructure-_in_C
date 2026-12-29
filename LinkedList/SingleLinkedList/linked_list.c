@@ -81,7 +81,7 @@ ListNode* delete(ListNode *head, ListNode *pre)
     return head;
 }
 
-ListNode *reverse(ListNode *head)
+stListNode *reverse(ListNode *head)
 {
     //three pointers using for circulate the linked list
     ListNode *p, *q, *r;
